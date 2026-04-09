@@ -1,0 +1,62 @@
+[
+    {
+        "stamp": "2026-04-06",
+        "label": "FOOD",
+        "cost": 200.0,
+        "memo": "biryani"
+    },
+    {
+        "stamp": "2026-04-07",
+        "label": "FOOD",
+        "cost": 100.0,
+        "memo": "mess"
+    },
+    {
+        "stamp": "2026-04-08",
+        "label": "400",
+        "cost": 400.0,
+        "memo": "restaurant"
+    },
+    {
+        "stamp": "2026-04-07",
+        "label": "TRAVEL",
+        "cost": 300.0,
+        "memo": "metro"
+    },
+    {
+        "stamp": "2026-04-07",
+        "label": "TRAVEL",
+        "cost": 200.0,
+        "memo": "metro"
+    },
+    {
+        "stamp": "2026-04-08",
+        "label": "TRAVEL",
+        "cost": 400.0,
+        "memo": "auto"
+    },
+    {
+        "stamp": "2026-04-08",
+        "label": "TRAVEL",
+        "cost": 230.0,
+        "memo": "auto+walk"
+    },
+    {
+        "stamp": "2026-04-07",
+        "label": "FOOD",
+        "cost": 100.0,
+        "memo": "chapathi"
+    },
+    {
+        "stamp": "2026-04-08",
+        "label": "FOOD",
+        "cost": 130.0,
+        "memo": "fried rice"
+    },
+    {
+        "stamp": "2026-04-07",
+        "label": "RENT",
+        "cost": 100.0,
+        "memo": "todays rent"
+    }
+]

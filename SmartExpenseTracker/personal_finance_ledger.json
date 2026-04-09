@@ -1,0 +1,56 @@
+[
+    {
+        "stamp": "2026-04-06 21:29",
+        "label": "RENT",
+        "cost": 5000.0,
+        "note": "this is my montgly expense for house rent"
+    },
+    {
+        "stamp": "2026-04-06 21:30",
+        "label": "TRAVEL",
+        "cost": 8000.0,
+        "note": "my monthly average of travelling expenses"
+    },
+    {
+        "stamp": "2026-04-06 21:38",
+        "label": "RENT",
+        "cost": 200.0,
+        "note": "today for pg"
+    },
+    {
+        "stamp": "2026-04-06 21:38",
+        "label": "TRAVEL",
+        "cost": 210.0,
+        "note": "metro and auto"
+    },
+    {
+        "stamp": "2026-04-06 21:38",
+        "label": "TRAVEL",
+        "cost": 180.0,
+        "note": "auto"
+    },
+    {
+        "stamp": "2026-04-06 21:39",
+        "label": "TRAVEL",
+        "cost": 230.0,
+        "note": "metro+bike"
+    },
+    {
+        "stamp": "2026-04-06 21:45",
+        "label": "TRAVEL",
+        "cost": 200.0,
+        "note": "metro"
+    },
+    {
+        "stamp": "2026-04-06 21:45",
+        "label": "TRAVEL",
+        "cost": 170.0,
+        "note": "petrol for bike"
+    },
+    {
+        "stamp": "2026-04-06 21:46",
+        "label": "TRAVEL",
+        "cost": 250.0,
+        "note": "auto"
+    }
+]
